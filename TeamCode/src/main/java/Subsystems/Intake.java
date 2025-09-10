@@ -13,7 +13,7 @@ public class Intake implements Subsystem {
     private Intake(){}
 
 
-    MotorEx intake = new MotorEx("INTAKE");
+    MotorEx intake = new MotorEx("Pindurar");
 
     public Command take(double power) {return new SetPower(intake, power).requires(this);}
     public Command realese(double power) {return new SetPower(intake, power).requires(this);}
